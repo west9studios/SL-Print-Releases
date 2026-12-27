@@ -2,7 +2,7 @@
 
 **Reverse, mirror, whip and fold back the notes of any instrument.** A free VST3 plugin for macOS from West 9 Studios.
 
-[**Download SL Print 1.0 (build 11)**](https://github.com/west9studios/SL-Print-Releases/releases/latest) · 1.7 MB · 26 December 2026 · macOS 13 or later, Apple silicon and Intel · no account or licence key
+[**Download SL Print 1.0 (build 14)**](https://github.com/west9studios/SL-Print-Releases/releases/latest) · 1.7 MB · 27 December 2026 · macOS 13 or later, Apple silicon and Intel · no account or licence key
 
 ![SL Print: a printed note with its vamp, whip, envelope and pitch drawn over it, and the controls that shape it](Screenshots/SL_Print_main_GUI.png)
 
@@ -27,12 +27,14 @@ After that it tells you when there is a new version, and installs it when you sa
 
 ## What's new
 
-- Plays any VST3 instrument from finished prints of its notes, so they can be shaped in ways a live instrument can't be.
-- Reverse and Mirror, with Reverse ready for automation note by note.
-- Every note at a set length, in time with your song. Short sounds can be stretched, or folded back out of their own tail.
-- Vamp and Whip lead into each note, and the note stays on the beat.
-- Attack and decay in twelve shapes, glide, pitch bend, and a transient for snap.
-- See each print as you play it.
+- New in the family: SL One Shot, which plays one-shots from your own folders, and single hits straight out of loops.
+- SL One Shot's window, opened from here, shows which hit is playing: the white line runs through each as it is heard (from SL One Shot's build 7).
+- Start and End: choose which part of the instrument's note is used. A strip above the print shows the note as it was played; drag either end of the lit part. Reversed, the note begins at the End and lands on the Start.
+- Go closer to place them exactly: the buttons beside the strip, a pinch on the trackpad, or ⌘ with the mouse wheel.
+- SL One Shot's hits take turns inside \(name): each of them is printed, and they come in the order you gave them.
+- The panel tells you when your DAW hasn't made room for the vamp or the whip yet, and what to do about it.
+- An instrument that changes its own delay when you choose another sound still lands in time.
+- Used inside SL Groove Accomplice, the vamp and the whip are heard from its build 23. They were silent before.
 
 ## More from West 9 Studios
 
@@ -52,3 +54,4 @@ After that it tells you when there is a new version, and installs it when you sa
 - [SL Groove Accomplice](https://github.com/west9studios/SL-Groove-Accomplice-Releases): patterns, chords and melodies for any instrument, in time with your song.
 - [SL Instrument](https://github.com/west9studios/SL-Instrument-Releases): play your own SFZ instruments and SoundFonts where they are, and build new ones.
 - [SL Print](https://github.com/west9studios/SL-Print-Releases): reverse, mirror, whip and fold back the notes of any VST3 instrument.
+- [SL One Shot](https://github.com/west9studios/SL-One-Shot-Releases): play one-shots from your own folders, and single hits straight out of loops.
