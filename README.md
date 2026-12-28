@@ -2,7 +2,7 @@
 
 **Reverse, mirror, whip and fold back the notes of any instrument.** A free VST3 plugin for macOS from West 9 Studios.
 
-[**Download SL Print 1.0 (build 15)**](https://github.com/west9studios/SL-Print-Releases/releases/latest) · 1.7 MB · 27 December 2026 · macOS 13 or later, Apple silicon and Intel · no account or licence key
+[**Download SL Print 1.0.1 (build 18)**](https://github.com/west9studios/SL-Print-Releases/releases/latest) · 1.7 MB · 28 December 2026 · macOS 13 or later, Apple silicon and Intel · no account or licence key
 
 ![SL Print: a printed note with its vamp, whip, envelope and pitch drawn over it, and the controls that shape it](Screenshots/SL_Print_main_GUI.png)
 
@@ -27,7 +27,8 @@ After that it tells you when there is a new version, and installs it when you sa
 
 ## What's new
 
-- Housekeeping only: the download page now shows just the newest version.
+- Small fixes and improvements, so everything works as it should.
+- New in the family: Wire Desk, which draws app, web and phone screens as wireframes, and Wax Lyrical, which helps you write songs.
 
 ## More from West 9 Studios
 
@@ -41,6 +42,8 @@ After that it tells you when there is a new version, and installs it when you sa
 - [Film Deck](https://github.com/west9studios/Film-Deck-Releases): edit video on your Mac.
 - [Film Player](https://github.com/west9studios/Film-Player-Releases): watch your films in almost any format, right where they are.
 - [Code Desk](https://github.com/west9studios/Code-Desk-Releases): lightweight code-editing for your Mac.
+- [Wire Desk](https://github.com/west9studios/Wire-Desk-Releases): draw screens as wireframes that people and AIs can build from.
+- [Wax Lyrical](https://github.com/west9studios/Wax-Lyrical-Releases): write songs with rhymes, syllables and ideas beside you.
 
 ### VST3 plugins
 
