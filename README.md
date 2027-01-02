@@ -2,7 +2,7 @@
 
 **Reverse, mirror, whip and fold back the notes of any instrument.** A free VST3 plugin for macOS from West 9 Studios.
 
-[**Download SL Print 1.0.2 (build 20)**](https://github.com/west9studios/SL-Print-Releases/releases/latest) · 1.7 MB · 28 December 2026 · macOS 13 or later, Apple silicon and Intel · no account or licence key
+[**Download SL Print 1.0.3 (build 22)**](https://github.com/west9studios/SL-Print-Releases/releases/latest) · 1.8 MB · 2 January 2027 · macOS 13 or later, Apple silicon and Intel · no account or licence key
 
 ![SL Print: a printed note with its vamp, whip, envelope and pitch drawn over it, and the controls that shape it](Screenshots/SL_Print_main_GUI.png)
 
@@ -28,7 +28,7 @@ After that it tells you when there is a new version, and installs it when you sa
 ## What's new
 
 - Small fixes and improvements, so everything works as it should.
-- The other West 9 products are easier to look through: five in a row, in About and in Help.
+- About has a Footprint section: how hard the plugin is working, and how much memory the prints take.
 
 ## More from West 9 Studios
 
